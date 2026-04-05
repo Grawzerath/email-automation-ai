@@ -1,0 +1,5 @@
+anthropic>=0.30
+google-api-python-client>=2.100
+google-auth-oauthlib>=1.0
+python-dotenv>=1.0
+requests>=2.28
